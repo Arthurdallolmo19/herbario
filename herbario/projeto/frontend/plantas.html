@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Herbário Xd3000 — Minhas Plantas</title>
+  <!-- Reaproveita seu style.css global -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Estilos específicos desta página -->
+  <link rel="stylesheet" href="plantas.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Herbário Xd3000</h1>
+      <div class="subtitle">Digital</div>
+    </div>
+  </header>
+
+  <main class="container container-col">
+    <!-- Barra de ações -->
+    <section class="card actions-bar">
+      <input id="busca" type="text"
+        placeholder="Buscar por nome, local, descrição..."
+        aria-label="Buscar plantas">
+      <a href="index.html" class="btn btn-ghost link-like">← Voltar</a>
+      <a href="index.html" id="novaPlanta" class="btn btn-primary">+ Nova planta</a>
+    </section>
+
+    <!-- Lista -->
+    <section id="lista" class="card list-card">
+      <!-- Cards gerados pelo JS -->
+    </section>
+  </main>
+
+  <script src="plantas.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herbário Xd3000 — Cadastrar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Herbário Xd3000</h1>
+      <div class="subtitle">Digital</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Cadastrar</h2>
+
+      <form id="form-cadastro" autocomplete="on">
+        <div class="grid">
+          <div class="row">
+            <label for="nomeCientifico">Nome da planta</label>
+            <input type="text" id="nomeCientifico" name="nomeCientifico" placeholder="Ex.: Alecrim" required />
+          </div>
+
+          <div class="row">
+            <label for="local">Local de coleta</label>
+            <input type="text" id="local" name="local" placeholder="Ex.: Casa do Otto — RS" />
+          </div>
+
+          <div class="row">
+            <label for="data">Data da coleta</label>
+            <input type="date" id="data" name="data" />
+          </div>
+
+          <div class="row">
+            <label for="foto">Foto (opcional)</label>
+            <input type="file" id="foto" name="foto" accept="image/*" />
+            <p class="hint">Se enviada, será salva localmente no navegador (base64).</p>
+          </div>
+
+          <div class="row grid-1">
+            <label for="descricao">Descrição / Observações</label>
+            <textarea id="descricao" name="descricao" placeholder="Ex.: Folhas opostas, aroma característico, coletada em área urbana..."></textarea>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-ghost" id="btn-cancelar">Cancelar</button>
+          <!-- Removido o <a> de dentro do botão -->
+          <button id="botao" type="submit" class="btn btn-primary">Cadastrar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

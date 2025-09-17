@@ -1,0 +1,116 @@
+.container-col {
+    flex-direction: column;
+    gap: 16px;
+    max-width: 1024px;
+    width: 100%;
+  }
+  
+  .actions-bar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  
+  .actions-bar input[type="text"] {
+    flex: 1;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #cfe0c8;
+    background: #fbfdf9;
+    font-size: 15px;
+    outline: none;
+  }
+  .actions-bar input[type="text"]:focus {
+    border-color: #77a96a;
+    box-shadow: 0 0 0 4px rgba(117, 168, 102, 0.15);
+    background: #ffffff;
+  }
+  
+  .link-like {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .list-card {
+    padding: 0;
+  }
+  
+  .list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 16px 8px 16px;
+  }
+  
+  .row-card {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 16px;
+    align-items: start;
+    padding: 16px;
+    border-top: 1px solid #e6efe3;
+  }
+  
+  .row-card:first-child {
+    border-top: none;
+  }
+  
+  .row-card .thumb,
+  .row-card .thumb-fallback {
+    width: 128px;
+    height: 128px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 1px solid #e6efe3;
+  }
+  
+  .row-card .thumb-fallback {
+    border-style: dashed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #375c30;
+    background: #fbfdf9;
+  }
+  
+  .row-card h3 {
+    font-size: 18px;
+    color: #2e4a28;
+    line-height: 1.2;
+    margin: 0;
+  }
+  
+  .badge {
+    background: #eef6eb;
+    border: 1px solid #cfe0c8;
+    border-radius: 999px;
+    padding: 4px 8px;
+    font-size: 12px;
+    color: #2e4a28;
+  }
+  
+  .row-card p {
+    margin-top: 4px;
+    color: #375c30;
+    font-size: 14px;
+  }
+  
+  .row-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  /* Responsivo */
+  @media (max-width: 720px) {
+    .row-card {
+      grid-template-columns: 1fr;
+    }
+    .row-actions {
+      flex-direction: row;
+      justify-content: flex-end;
+    }
+  }
